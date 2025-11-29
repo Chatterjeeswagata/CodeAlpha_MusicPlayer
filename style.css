@@ -1,0 +1,43 @@
+.body {
+    background: #121212;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+.player {
+    text-align: center;
+    width: 300px;
+    padding: 20px;
+    background: #d70909;
+    border-radius: 15px;
+}
+
+.controls button {
+    background: #6c0ae4;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#progress {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.volume-box {
+    margin-top: 10px;
+}
+#playlist li {
+    background: #a6cce8;
+    padding: 8px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 8px;
+}
